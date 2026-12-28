@@ -1,6 +1,6 @@
 # Notas del proyecto
 
-S.I.B UAI (sistema inteligente de búsqueda; antes "Bitácora Académica") es una herramienta no oficial sobre reglamentos, plazos, trámites y responsables de pregrado para la Escuela de Comunicaciones y Periodismo de la UAI. Está dirigida a estudiantes, docentes, equipos administrativos y autoridades.
+TIA Norma (antes "S.I.B UAI" y "Bitácora Académica") es una herramienta no oficial sobre reglamentos, plazos, trámites y responsables de pregrado para la Escuela de Comunicaciones y Periodismo de la UAI. Está dirigida a estudiantes, docentes, equipos administrativos y autoridades.
 
 - Sitio: https://fjreboll.github.io/sib-uai/
 - Corte de la información: 7 de octubre de 2026. La sección de cohortes se agregó el 8 de octubre de 2026. Actualización del 9 de noviembre de 2026: se usan las versiones del portal de Transparencia UAI (www.uai.cl/la-universidad/transparencia) y, ante conflicto, la más reciente; se agregan los reglamentos por cohorte 2020–2025, admisión 2025, aranceles 2026–2027, magíster, protocolo de padres/madres/cuidadores 2026 y política de IA 2026.
@@ -8,7 +8,7 @@ S.I.B UAI (sistema inteligente de búsqueda; antes "Bitácora Académica") es un
 ## Estructura del sitio
 
 1. **Inicio:** título, la pregunta "¿En qué año ingresaste a la UAI?", el buscador y tres preguntas sugeridas.
-2. **Asistente ("Consulta al S.I.B"):** responde solo con la normativa recopilada y cita el documento y el artículo. En GitHub Pages funciona como búsqueda local. La versión con IA funciona dentro de Claude.
+2. **Asistente ("Consulta a TIA Norma"):** responde solo con la normativa recopilada y cita el documento y el artículo. En GitHub Pages funciona como búsqueda local. La versión con IA funciona dentro de Claude.
 3. **Trámites y plazos:**
    - La cohorte elegida.
    - Los próximos 5 plazos del Calendario Académico 2026.
@@ -63,3 +63,7 @@ La opción "Atiendo estudiantes" recuerda verificar el año de ingreso del estud
 - Usuario objetivo: secretarías académicas y encargados de gestión académica estudiantil. Los textos hablan del "estudiante" en tercera persona.
 - Ficha del caso con 5 factores: unidad, sede, cohorte, ciclo y situación académica. Se guarda solo en el navegador (`sib.caso`); no se deben ingresar datos personales.
 - El asistente detecta qué factores cambian la respuesta según la consulta y los pregunta uno a uno antes de responder (con opción de omitir o responder con la regla general). Cada respuesta muestra el caso, incluye "Aplicación al caso" y un botón para copiarla.
+
+## Iteración 11 (28-dic-2026): TIA Norma
+
+- Nuevo nombre: TIA Norma (antes "La tIA" en la presentación ConectIA, "S.I.B UAI" en el portal). Cambia en el título, el banner, el asistente, el pie, las instrucciones del modelo, la batería de preguntas y los README. La URL (`fjreboll.github.io/sib-uai`) y el repositorio se mantienen.
