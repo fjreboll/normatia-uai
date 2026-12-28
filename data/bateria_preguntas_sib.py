@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Batería de preguntas y respuestas de S.I.B UAI (corte 9-nov-2026).
+"""Batería de preguntas y respuestas de TIA Norma (corte 9-nov-2026).
 Genera bateria_preguntas_sib.csv y .tsv con: Pregunta | Respuesta | Factores del caso | Fuentes.
 Todas las respuestas salen de base_normativa_uai_fcom_2026-10-07.md (IDs del catálogo)."""
 import csv, pathlib
@@ -144,8 +144,8 @@ Q = [
 ("¿Quién puede recibir la Beca de Honor Académico?",
  "Estudiantes de la cohorte 2023 en adelante con el mejor promedio de su carrera por cohorte y sede, al menos 50 créditos aprobados el año anterior sin reprobar, al día en inglés y Educación Física y sin sanciones vigentes. Exime del 25 % de las cuotas mensuales de ese año.",
  "Cohorte · Sede", "UAI-REG-11, arts. 2, 4 y 5"),
-("Un estudiante consulta por una norma de otra Escuela. ¿Qué cubre S.I.B?",
- "S.I.B cubre la norma general de pregrado UAI y las reglas propias de la Escuela de Comunicaciones y Periodismo. Para reglas específicas de otra unidad, deriva a esa Escuela o a la Secretaría Académica de Pregrado.",
+("Un estudiante consulta por una norma de otra Escuela. ¿Qué cubre TIA Norma?",
+ "TIA Norma cubre la norma general de pregrado UAI y las reglas propias de la Escuela de Comunicaciones y Periodismo. Para reglas específicas de otra unidad, deriva a esa Escuela o a la Secretaría Académica de Pregrado.",
  "Otra unidad UAI", f"{R26}"),
 ]
 out = pathlib.Path(__file__).parent
